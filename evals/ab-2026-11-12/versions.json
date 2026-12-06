@@ -1,0 +1,9 @@
+{
+  "baseline_commit": "82c3bfb92f3b82301df7e85ee99a011e5ab55d56",
+  "baseline": "variant-k",
+  "updated": "variant-m",
+  "baseline_tree_sha256": "08bec0a38b8c8512a553f534ab0c72ef3ff04bceb2892be087fb8d97e90da4f6",
+  "updated_tree_sha256": "4340d6875f2249e38c399001219e3564b0a42ad1971fa4211892b1519c5d5d67",
+  "tree_hash_algorithm": "SHA-256 of each sorted relative POSIX filename, NUL, raw file bytes, NUL; pycache excluded",
+  "generation_model": "Same inherited parent model and reasoning settings, with no per-agent override; exact provider build, seed and temperature unavailable"
+}

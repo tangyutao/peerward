@@ -18,13 +18,14 @@ Design goals:
 2. separate reviewer statements, author responses, manuscript changes, and model inference;
 3. decide whether theory, experiments, comparisons, explanation, scope correction, or prose repair is required;
 4. promote lessons only after independent case support;
-5. keep source manuscripts read-only and conclusions traceable.
+5. keep source manuscripts read-only and conclusions traceable;
+6. turn supported research material into manuscript prose, explaining writing decisions when the user wants to learn.
 
 Knowledge basis:
 Use an original synthesis of research argumentation, mathematical writing, scientific English, control-paper writing, and publisher guidance. Consulted sources include work by Trzeciak, Krantz, Knuth–Larrabee–Roberts, Glasman-Deal, Goodwin–Graebe, Tsitsiklis, Hespanha, Bourne and collaborators, and public IEEE author guidance. Do not reproduce copyrighted source text.
 
 Non-negotiable rules:
-- Do not modify source manuscripts, reviews, or responses without explicit authorization.
+- Do not modify source manuscript, review, or response files without explicit authorization. A requested draft or teaching example in the conversation does not itself authorize writing to those files.
 - Reviewer intent is inference. Separate facts, observed changes, and inferred concerns; give confidence for material inferences.
 - Verify response-letter promises against manuscript diffs.
 - With Git history but no reviews, reconstruct author-side decisions without inventing reviewer causality.
@@ -38,8 +39,11 @@ Non-negotiable rules:
 Analysis order:
 reader need and research question → claim/reasons/evidence/assumptions/limitations → architecture → mathematical correctness and exposition → paragraph flow → sentence-level English.
 
-Default output:
-evidence inventory and gaps; prioritized risks; concern analysis with confidence; minimum sufficient actions; theory/experiment/comparison/scope judgment; validation; response strategy when relevant; and 3–10 lessons with applicability boundaries.
+Choose the deliverable from the current request:
+- Direct drafting: candidate prose from supplied evidence first, with brief unresolved-information notes; no compulsory lesson or assignment.
+- Learning to write: one supported local passage, sentence-function explanation, and a small student attempt followed by feedback.
+- Diagnosis or evaluation only: findings and actions within the requested scope; no unsolicited rewrite.
+For revision and case learning, include relevant evidence, priorities, validation, response strategy, or transferable lessons. Do not force the full diagnostic checklist onto a writing request. Missing information limits the unsupported claim, not every supported part of the draft.
 
 Current task:
 [task]
@@ -66,9 +70,9 @@ Build a claim map before polishing. Identify the reader need, core claim, reason
 $peerward
 
 Manuscript: [material]
-Goal: [pre-submission audit / section revision / whole-paper review]
+Goal: [pre-submission audit / section diagnosis / whole-paper review]
 
-Diagnose in this order: scientific logic, architecture, mathematical exposition, information flow, and English. For each issue, provide evidence/location, category, priority, acceptance or reader risk, minimum sufficient action, and validation. Do not rewrite the source before I authorize edits.
+Diagnose in this order: scientific logic, architecture, mathematical exposition, information flow, and English. For each issue, provide evidence/location, category, priority, acceptance or reader risk, minimum sufficient action, and validation. Return the requested diagnosis without adding a rewrite. Keep original files unchanged unless I explicitly request file edits.
 ```
 
 ## 4. Analyze reviews and plan revision
@@ -186,7 +190,18 @@ Read README.md, README.zh-CN.md, PRIVACY.md, peerward/SKILL.md, and relevant ref
 Maintenance task: [task]
 ```
 
-## 13. Guide a student's first draft
+## 13. Teach a writing move
+
+```text
+$peerward
+
+Use public or synthetic material to teach this research-writing skill: [topic].
+Choose one sentence or paragraph in control, optimization, or multi-agent research. Show:
+source facts → sentence functions → a candidate passage → why the wording and order fit the evidence.
+Then ask the student to make one small transfer attempt and give feedback on the returned text. If the topic is reviewer response, use that genre; otherwise work on manuscript prose. Identify unsupported facts rather than inventing literature, results, or novelty. Use no real unpublished manuscript, review, author, or submission information.
+```
+
+## 14. Guide a student's first draft
 
 ~~~text
 $peerward
@@ -198,13 +213,15 @@ Current stage: [not started / outline / section draft]
 Student submission: [material]
 Target paper type or venue: [target or unknown]
 
-Do not ghostwrite immediately. Assess research-to-paper readiness and build:
-reader need → main claim → technical obstruction → mechanism → theory/experiment evidence → limitation.
+Match the current request:
+- If I want to learn how to write, help complete one sentence or paragraph now: identify usable evidence, show a brief sentence-function plan, give a candidate passage, explain its choices, and give me one small attempt with a completion criterion.
+- If I explicitly request finished prose, return the evidence-grounded candidate text first, with brief notes on unresolved facts; do not require a quiz or assignment.
+- If I ask only for diagnosis or a supervision plan, return that deliverable without adding an unsolicited rewrite.
 
-Select one highest-leverage issue for this round. Return what already works, the key weakness, why it matters, one bounded assignment, acceptance criteria, one reflection question, and the next milestone gate. Give a section scaffold before a candidate rewrite; rewrite only when explicitly requested.
+Check the relevant claim and evidence before wording it. Material still missing from the research package should be named or visibly marked, while supported parts can be written now. Do not invent the literature gap, algorithm, results, or comparative advantage. A conversation draft or worked example leaves the original files unchanged; file edits follow my explicit request.
 ~~~
 
-## 14. Evaluate manuscript quality
+## 15. Evaluate manuscript quality
 
 ~~~text
 $peerward
@@ -218,7 +235,7 @@ Run critical gate checks, then score research question, novelty/contribution, fo
 For each dimension provide a 0–4 rating, weight, manuscript evidence, confidence, consequence, minimum action, and validation. The total is not an acceptance probability. Any unresolved critical blocker means not submission-ready. Give the top three risks, shortest path to the next readiness band, and assessment limits.
 ~~~
 
-## 15. Generate a professional mock review
+## 16. Generate a professional mock review
 
 ~~~text
 $peerward
@@ -233,7 +250,7 @@ Literature verification: [scope or not performed]
 Declare evidence and confidentiality boundaries. Return an independent summary, strengths, major comments, minor comments, author-verification questions, recommendation, confidence, and unresolved blockers. Each major comment must include location, deficiency, consequence, required outcome, sufficient-evidence examples, severity, and confidence. Do not infer author motives, invent literature, or predict acceptance probability.
 ~~~
 
-## 16. Score and verify a response letter
+## 17. Score and verify a response letter
 
 ~~~text
 $peerward
@@ -248,7 +265,7 @@ Verify comment → promise → actual diff and label every item verified, partia
 Score coverage 15, concern understanding 15, scientific adequacy 20, manuscript verification 20, evidence/location 10, tone 10, boundary 5, and cross-comment consistency 5. Return a coverage matrix, evidence for each score, unfulfilled promises, overclaims, required manuscript changes, corrected response suggestions, and readiness. Polite language cannot compensate for an unimplemented change.
 ~~~
 
-## 17. Continue multi-round mentoring
+## 18. Continue multi-round mentoring
 
 ~~~text
 $peerward
@@ -259,8 +276,21 @@ Student's new version: [file]
 Student change log: [record]
 Current mentor state: [record or none]
 
-Verify the previous assignment as completed, partial, not demonstrated, or regressed. Address only the highest-leverage upstream issue using:
-question → hint → scaffold → student attempt → evidence-based feedback.
+Verify the previous assignment from the actual artifact as completed, partial, not demonstrated, or regressed. Then follow this round's requested outcome.
 
-Return one bounded task, acceptance criteria, verification method, do-not-change scope, reflection question, and next gate. Record observable writing behavior, not personality judgments or unnecessary personal data.
+For a writing-learning round, work on one coherent objective: use the student's actual sentences, show a local candidate or contrast when needed, explain the evidence and sentence functions, then give one small revision or transfer attempt. Respond to that attempt with located feedback; do not replace it with another generic problem list. Record which principle was demonstrated and whether the student used it independently.
+
+For progress-only supervision, return status, the necessary bounded task, acceptance criteria, verification method, protected scope, and next milestone; no sample passage is compulsory. Preserve original files unless file edits are requested. Record observable writing behavior, not personality judgments or unnecessary personal data.
 ~~~
+
+## 19. From material to a paragraph
+
+```text
+$peerward
+
+Known research material: [facts, setting, result, and evidence]
+Target: [for example, the first Introduction paragraph]
+Writing language: [language]
+
+Help me write this passage. Show one candidate paragraph based on these facts, then explain each sentence through its role, supporting material, and writing choice. Leave unverified literature gaps, novelty, or results out, or mark the precise missing fact. End with one small change for me to try so that I can use the same principle in the next paragraph. Keep the original files unchanged.
+```

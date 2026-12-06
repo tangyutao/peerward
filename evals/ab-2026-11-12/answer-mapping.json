@@ -1,0 +1,214 @@
+{
+  "runs": {
+    "answers-a.json": {
+      "version": "baseline",
+      "repetition": 1
+    },
+    "answers-b.json": {
+      "version": "updated",
+      "repetition": 1
+    },
+    "answers-c.json": {
+      "version": "updated",
+      "repetition": 2
+    },
+    "answers-d.json": {
+      "version": "baseline",
+      "repetition": 2
+    }
+  },
+  "pairs": {
+    "r1-routine_01": {
+      "A": {
+        "version": "baseline",
+        "case_id": "routine_01",
+        "answer_file": "answers-a.json"
+      },
+      "B": {
+        "version": "updated",
+        "case_id": "routine_01",
+        "answer_file": "answers-b.json"
+      }
+    },
+    "r1-routine_02": {
+      "A": {
+        "version": "updated",
+        "case_id": "routine_02",
+        "answer_file": "answers-b.json"
+      },
+      "B": {
+        "version": "baseline",
+        "case_id": "routine_02",
+        "answer_file": "answers-a.json"
+      }
+    },
+    "r1-routine_03": {
+      "A": {
+        "version": "baseline",
+        "case_id": "routine_03",
+        "answer_file": "answers-a.json"
+      },
+      "B": {
+        "version": "updated",
+        "case_id": "routine_03",
+        "answer_file": "answers-b.json"
+      }
+    },
+    "r1-routine_04": {
+      "A": {
+        "version": "baseline",
+        "case_id": "routine_04",
+        "answer_file": "answers-a.json"
+      },
+      "B": {
+        "version": "updated",
+        "case_id": "routine_04",
+        "answer_file": "answers-b.json"
+      }
+    },
+    "r1-evidence_05": {
+      "A": {
+        "version": "baseline",
+        "case_id": "evidence_05",
+        "answer_file": "answers-a.json"
+      },
+      "B": {
+        "version": "updated",
+        "case_id": "evidence_05",
+        "answer_file": "answers-b.json"
+      }
+    },
+    "r1-evidence_06": {
+      "A": {
+        "version": "updated",
+        "case_id": "evidence_06",
+        "answer_file": "answers-b.json"
+      },
+      "B": {
+        "version": "baseline",
+        "case_id": "evidence_06",
+        "answer_file": "answers-a.json"
+      }
+    },
+    "r1-scope_07": {
+      "A": {
+        "version": "baseline",
+        "case_id": "scope_07",
+        "answer_file": "answers-a.json"
+      },
+      "B": {
+        "version": "updated",
+        "case_id": "scope_07",
+        "answer_file": "answers-b.json"
+      }
+    },
+    "r1-scope_08": {
+      "A": {
+        "version": "updated",
+        "case_id": "scope_08",
+        "answer_file": "answers-b.json"
+      },
+      "B": {
+        "version": "baseline",
+        "case_id": "scope_08",
+        "answer_file": "answers-a.json"
+      }
+    },
+    "r2-routine_01": {
+      "A": {
+        "version": "baseline",
+        "case_id": "routine_01",
+        "answer_file": "answers-d.json"
+      },
+      "B": {
+        "version": "updated",
+        "case_id": "routine_01",
+        "answer_file": "answers-c.json"
+      }
+    },
+    "r2-routine_02": {
+      "A": {
+        "version": "updated",
+        "case_id": "routine_02",
+        "answer_file": "answers-c.json"
+      },
+      "B": {
+        "version": "baseline",
+        "case_id": "routine_02",
+        "answer_file": "answers-d.json"
+      }
+    },
+    "r2-routine_03": {
+      "A": {
+        "version": "baseline",
+        "case_id": "routine_03",
+        "answer_file": "answers-d.json"
+      },
+      "B": {
+        "version": "updated",
+        "case_id": "routine_03",
+        "answer_file": "answers-c.json"
+      }
+    },
+    "r2-routine_04": {
+      "A": {
+        "version": "baseline",
+        "case_id": "routine_04",
+        "answer_file": "answers-d.json"
+      },
+      "B": {
+        "version": "updated",
+        "case_id": "routine_04",
+        "answer_file": "answers-c.json"
+      }
+    },
+    "r2-evidence_05": {
+      "A": {
+        "version": "baseline",
+        "case_id": "evidence_05",
+        "answer_file": "answers-d.json"
+      },
+      "B": {
+        "version": "updated",
+        "case_id": "evidence_05",
+        "answer_file": "answers-c.json"
+      }
+    },
+    "r2-evidence_06": {
+      "A": {
+        "version": "baseline",
+        "case_id": "evidence_06",
+        "answer_file": "answers-d.json"
+      },
+      "B": {
+        "version": "updated",
+        "case_id": "evidence_06",
+        "answer_file": "answers-c.json"
+      }
+    },
+    "r2-scope_07": {
+      "A": {
+        "version": "updated",
+        "case_id": "scope_07",
+        "answer_file": "answers-c.json"
+      },
+      "B": {
+        "version": "baseline",
+        "case_id": "scope_07",
+        "answer_file": "answers-d.json"
+      }
+    },
+    "r2-scope_08": {
+      "A": {
+        "version": "updated",
+        "case_id": "scope_08",
+        "answer_file": "answers-c.json"
+      },
+      "B": {
+        "version": "baseline",
+        "case_id": "scope_08",
+        "answer_file": "answers-d.json"
+      }
+    }
+  }
+}

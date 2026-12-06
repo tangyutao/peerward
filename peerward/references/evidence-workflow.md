@@ -16,6 +16,8 @@ Choose one representative manuscript and response per round. Record alternatives
 
 Read reviewer reports and response letters. Build a coverage table with round, reviewer comment, author response, claimed location, verified manuscript change, and status. Use `verified`, `partial`, `response-only`, `not-found`, or `uncertain`. If review evidence is absent or only indirectly implied, state `unknown` rather than inferring reviewer intent.
 
+Follow [revision-verification.md](revision-verification.md) for subpoints and baseline checks. Distinguish planned/completed/deferred commitments from their verification status. A changed file, present quote, or completed checklist is not enough to establish scientific resolution.
+
 Compare representative manuscripts semantically. Inspect framing, contributions, formulation, assumptions, information structure, theorem statements, solution concepts, proofs, gain conditions, implementability, module interfaces, experiments, baselines, metrics, limitations, and future-work boundaries. Line counts are navigation aids, not measures of scientific importance.
 
 ## Identify key nodes and decisions

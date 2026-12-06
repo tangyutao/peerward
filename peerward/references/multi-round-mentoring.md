@@ -13,6 +13,7 @@ Maintain a compact state record when the user authorizes a persistent file:
 - decisions already made and their reasons;
 - recurring student difficulties;
 - current assignment and acceptance criteria;
+- writing principle demonstrated, the student's resulting passage, and whether it transferred to a new passage;
 - next milestone;
 - evidence paths without private absolute paths in shared outputs.
 
@@ -35,6 +36,8 @@ Compare the student's new version with the prior artifact. Record:
 
 Do not accept “I revised it” without checking the artifact.
 
+Separate a change that is present from a concern that is resolved. Check whether earlier satisfied criteria still hold after a theorem, result, or section changes. If the prior artifact is unavailable, assess the current work without claiming improvement from a verified baseline.
+
 ### 3. Diagnose the highest-leverage issue
 
 Choose the earliest upstream failure:
@@ -47,9 +50,9 @@ Do not spend the round polishing downstream prose when an upstream issue remains
 
 Use:
 
-question → hint → scaffold → student attempt → evidence-based feedback
+supported material → scaffold or local demonstration → explanation of choices → student attempt → feedback on the actual wording
 
-Provide a candidate rewrite only when it teaches a visible principle or the user requests direct editing.
+Use a diagnostic question when essential information is missing. If the student cannot start, demonstrate a small passage rather than requiring an unaided draft first. A teaching request permits a local candidate in the response. For a direct request for finished candidate text, deliver it without a compulsory exercise; file editing remains separately scoped.
 
 ### 5. Assign a bounded task
 
@@ -73,6 +76,12 @@ Ask the student to state:
 - where the same lesson applies next.
 
 Update mentor state using observed results.
+
+When the round's goal is writing, retain the actual writing artifact as well as its review status. Assess transfer through the student's next passage, not merely an explanation of the rule. A supervision-plan-only task may still end with an assignment rather than a demonstration.
+
+For recurring issues, pair a located observation with its reader consequence, a bounded correction, and a transfer task. Generalize from the current student's artifacts; do not import another author's voice or simulate a named supervisor's personal judgments. Use [revision-closure.md](revision-closure.md) to advance after criteria are met without opening another optional polish loop.
+
+If the same difficulty recurs, inspect why the previous explanation did not transfer. Change the teaching intervention: have the student contrast a supported and unsupported claim, annotate a proof dependency, or apply the rule to an unseen paragraph. Judge the returned artifact before increasing independence; repeated praise or another finished rewrite does not demonstrate learning.
 
 ## Milestone gates
 

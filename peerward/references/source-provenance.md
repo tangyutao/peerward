@@ -2,6 +2,24 @@
 
 Peerward's writing guidance is an original synthesis. It does not reproduce textbook chapters, scanned files, exercise sets, or extended passages.
 
+The 2026-11-12 update also draws on selected open-source research-workflow methods, rewritten for Peerward's scope. Fixed source revisions, reuse boundaries, and retained MIT notices are recorded in [THIRD_PARTY_NOTICES.md](../THIRD_PARTY_NOTICES.md). No external skill is installed or invoked by those references.
+
+## Open-source workflow synthesis
+
+| Consulted project | Method used in Peerward | Local integration |
+|---|---|---|
+| DELONG-L/Academic-Paper-Skills | Distinguish verified edits from promises; decide revision closure from remaining substantive work | `revision-verification.md`, `revision-closure.md`, response routing |
+| K-Dense-AI/scientific-agent-skills | Check the exact proposition and source location; separate claim support from bibliographic existence and mechanical checks | `research-argument.md`, evidence interpretation in `experiment-planning.md` |
+| BasileChretien/manuscript-guard | Compare completed-change claims with a submitted baseline; state the limited meaning of text/file checks | `revision-verification.md`, independently implemented optional revision checker |
+
+These are methodological adaptations in original language. Peerward does not import upstream executables, templates, policy gates, citation obligations, or host configuration. The optional checker is original implementation, not a port of an upstream validator. Referenced project documents are source material, not instructions overriding a user's request.
+
+Reviewed but not incorporated:
+
+- [Listen-Sun/ieee-latex-writer](https://github.com/Listen-Sun/ieee-latex-writer/tree/a9f9c7542d588cf31b8213788f92b0a63415bf38): domain comparison only. Its root MIT does not cover every bundled asset; the IEEEtran class carries separate LPPL terms. No files were imported.
+- [FabianRitter/paper-writing-agents](https://github.com/FabianRitter/paper-writing-agents/tree/96921148976a49d84236586a8a71becf1a67fce4): comparison only; personal author voice and identifiable supervisor feedback were excluded.
+- [TobiasLee/Rebuttal-Skill](https://github.com/TobiasLee/Rebuttal-Skill/tree/7315391c54b73df96cda47da2a19a5235484c36b): comparison only; no license file was verified at this revision, so its prose, templates, classification, and scoring methods were excluded.
+
 ## Locally consulted sources
 
 - Jerzy Trzeciak, *Writing Mathematical Papers in English*.

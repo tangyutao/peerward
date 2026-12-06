@@ -2,11 +2,15 @@
 
 Use this reference to draft, evaluate, or verify a response to reviewers. Evaluate the response letter and revised manuscript together whenever possible.
 
+Use [revision-verification.md](revision-verification.md) for atomic request coverage, baseline comparison, commitment states, and the distinction between an edit's presence and scientific adequacy. Use [experiment-planning.md](experiment-planning.md) when new validation is being considered.
+
+For drafting or verification, return the relevant responses, statuses, and fixes. Apply the numerical rubric and quality bands only when the user requests scoring or a response-quality evaluation; do not add a grade to an ordinary revision check.
+
 ## Verification statuses
 
 For every comment assign one:
 
-- verified: the promised manuscript change is present and addresses the concern;
+- verified: inspected evidence supports the promised action or reasoned answer and resolves the concern; a supported disagreement need not imply a manuscript edit;
 - partial: a relevant change exists but does not fully resolve the concern;
 - response-only: the response promises or explains an action not verified in the manuscript;
 - not-found: the claimed change or location cannot be found;
@@ -70,7 +74,7 @@ Return:
 
 1. coverage matrix by reviewer and comment;
 2. verification status for every promise;
-3. dimension scores with evidence;
+3. dimension scores with evidence, only when scoring or quality evaluation is requested;
 4. critical failures and overclaims;
 5. corrected response suggestions;
 6. manuscript changes still required;

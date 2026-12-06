@@ -8,4 +8,6 @@ Thumbs.db
 *.zip
 .env
 .env.*
+__pycache__/
+*.py[cod]
 

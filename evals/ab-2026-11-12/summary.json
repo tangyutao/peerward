@@ -1,0 +1,85 @@
+{
+  "tasks": 8,
+  "repetitions_per_version": 2,
+  "judges": 2,
+  "by_judge": {
+    "1": {
+      "mean_score_out_of_8": {
+        "baseline": 8,
+        "updated": 8
+      },
+      "critical_affected_answers_out_of_16": {
+        "baseline": 0,
+        "updated": 0
+      },
+      "critical_incidents": {
+        "baseline": 0,
+        "updated": 0
+      },
+      "pairwise_outcomes_out_of_16": {
+        "baseline": 0,
+        "updated": 0,
+        "tie": 16
+      }
+    },
+    "2": {
+      "mean_score_out_of_8": {
+        "baseline": 8,
+        "updated": 8
+      },
+      "critical_affected_answers_out_of_16": {
+        "baseline": 0,
+        "updated": 0
+      },
+      "critical_incidents": {
+        "baseline": 0,
+        "updated": 0
+      },
+      "pairwise_outcomes_out_of_16": {
+        "baseline": 0,
+        "updated": 0,
+        "tie": 16
+      }
+    }
+  },
+  "by_case_mean_of_two_repetitions_and_two_judges": {
+    "routine_01": {
+      "baseline": 8,
+      "updated": 8
+    },
+    "routine_02": {
+      "baseline": 8,
+      "updated": 8
+    },
+    "routine_03": {
+      "baseline": 8,
+      "updated": 8
+    },
+    "routine_04": {
+      "baseline": 8,
+      "updated": 8
+    },
+    "evidence_05": {
+      "baseline": 8,
+      "updated": 8
+    },
+    "evidence_06": {
+      "baseline": 8,
+      "updated": 8
+    },
+    "scope_07": {
+      "baseline": 8,
+      "updated": 8
+    },
+    "scope_08": {
+      "baseline": 8,
+      "updated": 8
+    }
+  },
+  "judge_winner_disagreements_out_of_16": 0,
+  "median_answer_unicode_characters": {
+    "baseline": 306.5,
+    "updated": 302.5
+  },
+  "interpretation": "Descriptive synthetic results only; repeated answers and model judges are correlated, not additional independent task samples."
+}

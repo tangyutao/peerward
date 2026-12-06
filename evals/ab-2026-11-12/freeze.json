@@ -1,0 +1,8 @@
+{
+  "suite_sha256": "6a60b1504ad9893816cd60b2f718c5536aa81a3718e060878cf61dcacc7778cc",
+  "prompts_sha256": "c04b462c813984f2c8e387b4dcecc9224c0e6bf2ad352fd20df24ecc5b736dbe",
+  "case_count": 8,
+  "criteria_per_case": 4,
+  "repetitions_per_version": 2,
+  "judges": 2
+}

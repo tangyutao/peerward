@@ -37,6 +37,26 @@ For every major contribution, record:
 
 If the evidence supports convergence only under weight-balanced graphs, the contribution must not imply arbitrary directed graphs.
 
+## Check what each source actually supports
+
+For a central or disputed claim, identify the exact supporting theorem, derivation, table, protocol, or source passage and the version inspected. A compact note is sufficient; create IDs or a persistent evidence table only when several claims need tracking.
+
+Distinguish three questions: does the cited work exist, does the inspected passage support this proposition, and is the proposition sufficient for the paper's inference? A valid DOI answers only the first. A correct theorem citation does not verify that the manuscript meets its hypotheses.
+
+Compare the claim and evidence for:
+
+- mathematical objects, quantifiers, graph/system class, and assumptions;
+- information available to the algorithm and what was available only offline;
+- output quantity, convergence type/rate, time horizon, and initialization;
+- experimental baseline, metric, operating conditions, units, and uncertainty;
+- evidence role: proof, illustration, comparison, mechanism test, or explanation.
+
+Record direct support, partial support, contradiction, or unavailable evidence. Search snippets and bibliographic metadata locate sources; they do not authenticate the proposition. Missing access does not establish that prior work lacks a result.
+
+Use the strongest statement the evidence warrants. A finite set of simulations can illustrate a theorem's regime or support a bounded empirical claim; it cannot prove a universal guarantee. If no new evidence will be added, propose the exact narrower scope and propagate it through the paper. When the wording or evidence changes, recheck dependent claims instead of inheriting an old verification label.
+
+Calibration also preserves strength: retain an established direction, measured value, or valid conditional guarantee. Restrict only the unsupported dimension; do not replace a proved convergence statement with vague possibility merely because broader graph classes remain open. Distinguish an unverified proposition from a proposition shown false.
+
 ## Novelty test
 
 Compare the closest work along:

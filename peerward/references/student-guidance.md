@@ -4,11 +4,11 @@ Use this reference when helping a student turn research material into a first ma
 
 ## Goal
 
-Develop the student's ability to make and support scientific claims. Do not reduce mentoring to ghostwriting or sentence correction.
+Develop the student's ability to turn supported scientific material into clear prose. When the user asks to learn, make the writing decisions visible; when the user asks for candidate text, deliver it. Preserve the student's scientific decisions and authorship.
 
 ## Establish the writing contract
 
-Record:
+Infer the relevant context from the supplied material; ask only for missing information needed for the next writing unit:
 
 - research stage and target paper type;
 - available results, proofs, data, code, and literature map;
@@ -17,21 +17,23 @@ Record:
 - learning objective for the current round;
 - source boundaries and whether edits are authorized.
 
-Do not start drafting when the research question, contribution, or evidence package is still undefined. Create an evidence-gap list first.
+Missing results, novelty evidence, or references must not be invented. Identify the affected claim, then write the supported portion or use an explicit placeholder where useful. A known problem setting can support an opening paragraph even when the literature gap remains unknown. A full-paper readiness assessment is appropriate for planning a whole paper, not a prerequisite for writing every sentence.
 
 ## Use the assistance ladder
 
-Give the least intrusive assistance that can move the student forward:
+Choose the assistance that can move this student forward; the levels below are options, not a sequence of prerequisites. If a student asks how to begin or a prior hint did not help, demonstrate a small writing unit instead of repeating diagnostic questions.
 
 1. **Diagnostic question:** ask the student to identify the reader need, claim, or missing link.
 2. **Targeted hint:** name the kind of reasoning or evidence required.
-3. **Section scaffold:** provide paragraph functions, not finished prose.
-4. **Synthetic example:** demonstrate the pattern with fictional content.
-5. **Candidate rewrite:** provide text only when requested or when a concrete revision is needed, and label assumptions and unsupported placeholders.
+3. **Section scaffold:** map supplied facts to paragraph and sentence functions.
+4. **Worked example:** turn the student's supported material into a local candidate passage and explain the choices; use clearly fictional content only when necessary to illustrate an absent pattern.
+5. **Candidate rewrite:** provide a complete requested replacement, preserving scientific meaning and labeling unsupported placeholders.
 
-Do not keep the student at level 5 by default. After showing a rewrite, ask the student to explain the change and apply the principle elsewhere.
+For teaching, follow a demonstration with one manageable student attempt, then adjust support to the returned text. For a direct drafting request, do not require a lesson or exercise before delivering the prose. Demonstrating text in the response does not itself edit the original file.
 
 ## First-draft stages
+
+Use only the stages needed for the requested artifact. A local writing lesson can start from the relevant facts without completing an intake for the entire paper.
 
 ### Stage 0: research package
 
@@ -72,7 +74,19 @@ For each paragraph specify:
 - transition from the previous paragraph;
 - sentence that hands off to the next paragraph.
 
-### Stage 4: draft review
+### Stage 4: compose together
+
+Use [writing-workshop.md](writing-workshop.md) to bridge the paragraph plan and actual prose:
+
+1. Select one supported writing unit and identify the reader question it answers.
+2. Map facts to sentence functions and choose their order.
+3. Produce a candidate sentence or paragraph using those facts.
+4. Explain why its wording, transitions, and claim strength fit the evidence.
+5. Invite one small continuation or revision when teaching is the user's goal.
+
+The round should leave usable text, not only a list of faults or a writing assignment. If no study-specific sentence is supportable, show a clearly labeled synthetic example and name the exact missing input.
+
+### Stage 5: draft review
 
 Diagnose in this order:
 
@@ -82,7 +96,7 @@ Diagnose in this order:
 4. mathematical exposition;
 5. language and typography.
 
-### Stage 5: student self-review
+### Stage 6: student self-review
 
 Ask the student to submit:
 
@@ -96,7 +110,15 @@ Verify the change rather than accepting the student's description.
 
 ## Mentor feedback format
 
-Return:
+For a hands-on writing lesson, adapt this short sequence:
+
+1. **Writing unit:** what this sentence or paragraph must do for the reader;
+2. **Candidate text:** a supported local demonstration;
+3. **Explanation:** how the facts determine sentence order, wording, and scope;
+4. **Student attempt:** one bounded continuation or revision, with a concrete completion criterion;
+5. **Follow-up:** respond to the student's actual text and check transfer of the demonstrated principle.
+
+For an assessment or supervision-plan request, use the relevant parts of the existing mentor feedback format:
 
 1. **What is already working**, tied to evidence;
 2. **The highest-leverage weakness**;
